@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1G to 5G Comparison System | Mobile Network Evolution</title>
+  <meta name="description" content="Explore the evolution of mobile wireless communication from 1G analog voice to 5G intelligent connectivity. An academic micro-project for Sandip University, TE-AIML-D-01.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== 1. NAVIGATION BAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" id="brand-logo">
+        <div class="brand-icon"><i class="fa-solid fa-tower-broadcast"></i></div>
+        <span>1G<span style="color:var(--accent-cyan);">→</span>5G Evolution</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#timeline-section" class="nav-link">Evolution</a></li>
+          <li><a href="#generations-section" class="nav-link">Generations</a></li>
+          <li><a href="#comparison-section" class="nav-link">Compare</a></li>
+          <li><a href="#calculators-section" class="nav-link">Calculators</a></li>
+          <li><a href="#simulators-section" class="nav-link">Simulators</a></li>
+          <li><a href="#applications-section" class="nav-link">Applications</a></li>
+          <li><a href="#ai-wireless" class="nav-link">AI & ML</a></li>
+          <li><a href="#quiz-section" class="nav-link">Quiz</a></li>
+          <li><a href="#flashcards" class="nav-link">Flashcards</a></li>
+          <li><a href="#glossary-section" class="nav-link">Glossary</a></li>
+          <li><a href="#about-project" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="nav-action-btn open-search-trigger" title="Global Search (Ctrl+K)" id="nav-search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span class="desktop-only">Search</span>
+          <kbd style="font-size:0.7rem;opacity:0.6;background:rgba(255,255,255,0.1);padding:2px 4px;border-radius:3px;">Ctrl+K</kbd>
+        </button>
+
+        <button class="nav-action-btn" id="theme-toggle-btn" title="Toggle Light/Dark Theme">
+          <i class="fa-solid fa-sun"></i>
+          <span class="theme-label desktop-only">Light</span>
+        </button>
+
+        <button class="btn btn-presentation desktop-only" id="open-presentation-btn" style="padding: 8px 16px; font-size: 0.85rem;">
+          <i class="fa-solid fa-person-chalkboard"></i> Presentation
+        </button>
+
+        <button class="nav-toggle-btn" id="nav-toggle-btn" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-row">
+            <span class="hero-academic-badge">
+              <i class="fa-solid fa-graduation-cap"></i> Sandip University | NYECM03
+            </span>
+            <span class="section-tag">Group TE-AIML-D-01</span>
+          </div>
+
+          <h1 class="hero-title">1G TO 5G</h1>
+          <h2 class="hero-subtitle-gradient">MOBILE NETWORK EVOLUTION</h2>
+          <p class="hero-desc">
+            Explore the evolution of mobile communication from analog voice networks to high-speed intelligent connectivity. An academic interactive laboratory and exhibition.
+          </p>
+
+          <div class="hero-gen-indicators">
+            <div class="gen-chip chip-1g">1G <small>Analog</small></div>
+            <i class="fa-solid fa-arrow-right chip-arrow"></i>
+            <div class="gen-chip chip-2g">2G <small>Digital</small></div>
+            <i class="fa-solid fa-arrow-right chip-arrow"></i>
+            <div class="gen-chip chip-3g">3G <small>Broadband</small></div>
+            <i class="fa-solid fa-arrow-right chip-arrow"></i>
+            <div class="gen-chip chip-4g">4G <small>All-IP</small></div>
+            <i class="fa-solid fa-arrow-right chip-arrow"></i>
+            <div class="gen-chip chip-5g">5G <small>Intelligent</small></div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#timeline-section" class="btn btn-primary" id="hero-explore-btn">
+              <i class="fa-solid fa-compass"></i> Explore Evolution
+            </a>
+            <a href="#comparison-section" class="btn btn-secondary" id="hero-compare-btn">
+              <i class="fa-solid fa-code-compare"></i> Compare Generations
+            </a>
+            <a href="#simulators-section" class="btn btn-secondary" id="hero-sims-btn">
+              <i class="fa-solid fa-sliders"></i> Open Simulators
+            </a>
+            <a href="#quiz-section" class="btn btn-secondary" id="hero-quiz-btn">
+              <i class="fa-solid fa-circle-question"></i> Take Quiz
+            </a>
+            <button class="btn btn-presentation" id="hero-presentation-btn">
+              <i class="fa-solid fa-tv"></i> Presentation Mode
+            </button>
+            <button class="btn btn-secondary" id="open-journey-btn" style="border-color: var(--accent-purple); color: var(--accent-purple);">
+              <i class="fa-solid fa-route"></i> Guided Journey Tour
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-canvas-card">
+            <canvas id="hero-canvas" class="hero-canvas"></canvas>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:0.8rem;color:var(--text-muted);">
+              <span><i class="fa-solid fa-circle-dot" style="color:var(--accent-emerald);"></i> Active Cellular Simulation</span>
+              <span>Maxwell & Shannon Physics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PROJECT INFORMATION CARD ==================== -->
+    <section class="project-card-section" id="project-card">
+      <div class="container">
+        <div class="project-info-card">
+          <div class="project-meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Project Title</span>
+              <span class="meta-value">1G to 5G Comparison System</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Topic</span>
+              <span class="meta-value">Mobile Network Evolution</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Course</span>
+              <span class="meta-value">NYECM03 – Introduction to Wireless Communication</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Institution & School</span>
+              <span class="meta-value">Sandip University (SOCSE)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Department</span>
+              <span class="meta-value">Artificial Intelligence and Machine Learning</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Class & Group</span>
+              <span class="meta-value">T.E. AIML – Div D | Group: TE-AIML-D-01</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Semester & Academic Year</span>
+              <span class="meta-value">V Semester | 2026–27 (Odd Semester)</span>
+            </div>
+          </div>
+
+          <h3 class="team-header-title">
+            <i class="fa-solid fa-users-gear" style="color:var(--accent-cyan);"></i> Full Project Team Members
+          </h3>
+          <div class="team-grid">
+            <div class="team-member-card">
+              <div class="member-avatar">AP</div>
+              <div class="member-details">
+                <div class="member-name">ALUR PRANIL REDDY</div>
+                <div class="member-prn">PRN: 250105232019</div>
+                <div class="member-role">Network Architecture & Systems</div>
+              </div>
+            </div>
+
+            <div class="team-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #10b981, #0284c7);">KR</div>
+              <div class="member-details">
+                <div class="member-name">KOMMANABOINA RAMA SWAMY</div>
+                <div class="member-prn">PRN: 240105131203</div>
+                <div class="member-role">Wireless Propagation & Simulation</div>
+              </div>
+            </div>
+
+            <div class="team-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #a855f7, #ec4899);">SR</div>
+              <div class="member-details">
+                <div class="member-name">S V P K H RAMA CHANDRA VARMA</div>
+                <div class="member-prn">PRN: 240105131187</div>
+                <div class="member-role">AI & Signal Processing Module</div>
+              </div>
+            </div>
+
+            <div class="team-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">CH</div>
+              <div class="member-details">
+                <div class="member-name">CHUNDRU HEMANTH</div>
+                <div class="member-prn">PRN: 240105231340</div>
+                <div class="member-role">Performance Metrics & Analytics</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. EVOLUTION TIMELINE ==================== -->
+    <section class="section" id="timeline-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-timeline"></i> Central Feature</span>
+          <h2 class="section-title">Interactive Evolution Timeline</h2>
+          <p class="section-subtitle">Click on any generation to inspect its technological characteristics, mathematical foundations, advantages, and limitations.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-track">
+            <button class="timeline-node node-1g" data-gen="1g" id="timeline-node-1g">
+              <div class="node-circle">1G</div>
+              <span class="node-label">Analog Voice</span>
+              <span class="node-year">1980s</span>
+            </button>
+
+            <button class="timeline-node node-2g" data-gen="2g" id="timeline-node-2g">
+              <div class="node-circle">2G</div>
+              <span class="node-label">Digital Voice / SMS</span>
+              <span class="node-year">1990s</span>
+            </button>
+
+            <button class="timeline-node node-3g" data-gen="3g" id="timeline-node-3g">
+              <div class="node-circle">3G</div>
+              <span class="node-label">Mobile Broadband</span>
+              <span class="node-year">2000s</span>
+            </button>
+
+            <button class="timeline-node node-4g" data-gen="4g" id="timeline-node-4g">
+              <div class="node-circle">4G</div>
+              <span class="node-label">All-IP LTE / HD</span>
+              <span class="node-year">2010s</span>
+            </button>
+
+            <button class="timeline-node node-5g" data-gen="5g" id="timeline-node-5g">
+              <div class="node-circle">5G</div>
+              <span class="node-label">Intelligent Slices</span>
+              <span class="node-year">2020s+</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. GENERATIONS DEEP DIVE TABS ==================== -->
+    <section class="section" id="generations-section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Architectural Deep Dive</span>
+          <h2 class="section-title">1G through 5G Generation Profiles</h2>
+          <p class="section-subtitle">Detailed engineering breakdown of standards, modulations, security, advantages, and interactive simulations for each decade.</p>
+        </div>
+
+        <div class="gen-tabs-header">
+          <button class="gen-tab-btn active" data-target="1g" id="tab-btn-1g">1G (First Generation)</button>
+          <button class="gen-tab-btn" data-target="2g" id="tab-btn-2g">2G (Second Generation)</button>
+          <button class="gen-tab-btn" data-target="3g" id="tab-btn-3g">3G (Third Generation)</button>
+          <button class="gen-tab-btn" data-target="4g" id="tab-btn-4g">4G (Fourth Generation)</button>
+          <button class="gen-tab-btn" data-target="5g" id="tab-btn-5g">5G (Fifth Generation)</button>
+        </div>
+
+        <!-- 1G Pane -->
+        <div class="gen-tab-pane active" id="pane-1g">
+          <div class="deepdive-grid">
+            <div class="deepdive-card">
+              <div class="deepdive-header">
+                <span class="gen-badge-tag chip-1g">1G Standard: AMPS / NMT / TACS</span>
+                <span class="era-tag">Era: 1980s</span>
+              </div>
+              <h3 class="deepdive-title">1G — First Generation: Analog Voice</h3>
+              <p class="deepdive-comm">Analog Frequency Modulation (FM) • Circuit Switched • Dedicated FDMA</p>
+
+              <div class="specs-grid">
+                <div class="spec-box"><span class="spec-box-label">Channel Bandwidth</span><span class="spec-box-val">30 kHz (AMPS)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Frequency Band</span><span class="spec-box-val">800 – 900 MHz</span></div>
+                <div class="spec-box"><span class="spec-box-label">Typical Data Rate</span><span class="spec-box-val">None (2.4 kbps modem)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Latency</span><span class="spec-box-val">~500 ms (Call Setup)</span></div>
+              </div>
+
+              <p><strong>Cellular Concept & Frequency Reuse:</strong> 1G pioneered dividing geography into hexagonal cells, reusing the same frequencies across cluster sizes (N=7) without co-channel interference.</p>
+
+              <div class="adv-lim-grid">
+                <div class="adv-box">
+                  <h4>Advantages</h4>
+                  <ul>
+                    <li>First commercial mobile voice telephony</li>
+                    <li>Introduced frequency reuse topology</li>
+                    <li>Basic vehicular mobility</li>
+                  </ul>
+                </div>
+                <div class="lim-box">
+                  <h4>Limitations</h4>
+                  <ul>
+                    <li>Zero encryption (open to eavesdropping & cloning)</li>
+                    <li>Severe noise, static, and cross-talk</li>
+                    <li>No digital data or SMS capability</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive-sim-box">
+              <h4 class="sim-box-title"><i class="fa-solid fa-shapes" style="color:var(--gen-1g);"></i> Hexagonal Frequency Reuse (N=7 Cluster) & Handoff</h4>
+              <p class="sim-box-desc">Visualizes co-channel cells (labeled F_A through F_G) and simulated vehicular frequency handover between adjacent base stations.</p>
+              <canvas id="hex-canvas" class="sim-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2G Pane -->
+        <div class="gen-tab-pane" id="pane-2g">
+          <div class="deepdive-grid">
+            <div class="deepdive-card">
+              <div class="deepdive-header">
+                <span class="gen-badge-tag chip-2g">2G Standard: GSM / IS-95 CDMA</span>
+                <span class="era-tag">Era: 1990s</span>
+              </div>
+              <h3 class="deepdive-title">2G — Second Generation: Digital Voice & SMS</h3>
+              <p class="deepdive-comm">Digital Signaling • TDMA/CDMA • SIM Cards • SMS 160 chars • GPRS / EDGE</p>
+
+              <div class="specs-grid">
+                <div class="spec-box"><span class="spec-box-label">Channel Carrier</span><span class="spec-box-val">200 kHz (GSM TDMA 8 slots)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Frequency Band</span><span class="spec-box-val">900 / 1800 / 1900 MHz</span></div>
+                <div class="spec-box"><span class="spec-box-label">Typical Data Rate</span><span class="spec-box-val">14.4 kbps (64k GPRS, 170k EDGE)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Security</span><span class="spec-box-val">A5/1 Stream Cipher & SIM Auth</span></div>
+              </div>
+
+              <div class="adv-lim-grid">
+                <div class="adv-box">
+                  <h4>Advantages</h4>
+                  <ul>
+                    <li>Crystal clear digital voice codecs</li>
+                    <li>Global SMS text messaging revolution</li>
+                    <li>SIM cards enabled international roaming</li>
+                  </ul>
+                </div>
+                <div class="lim-box">
+                  <h4>Limitations</h4>
+                  <ul>
+                    <li>Very low data throughput; slow WAP</li>
+                    <li>High packet latency (~500 ms)</li>
+                    <li>Vulnerable to fake BTS (IMSI Catchers)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive-sim-box">
+              <h4 class="sim-box-title"><i class="fa-solid fa-paper-plane" style="color:var(--gen-2g);"></i> Animated SMS Transmission Pipeline</h4>
+              <p class="sim-box-desc">Simulate sending a 160-character SMS text from Phone A through BTS, BSC, and SMSC Store-and-Forward core to Phone B.</p>
+              <div style="display:flex;gap:8px;margin-bottom:12px;">
+                <input type="text" id="sms-input" class="calc-input" value="Hello 2G World!" placeholder="Type a message (max 160 chars)..." maxlength="160">
+                <button class="btn btn-primary" id="sms-send-btn" style="padding:8px 16px;">Send SMS</button>
+              </div>
+              <canvas id="sms-canvas" class="sim-canvas" style="height:190px;"></canvas>
+              <div id="sms-log" style="margin-top:10px;font-size:0.8rem;background:rgba(0,0,0,0.3);padding:10px;border-radius:6px;max-height:80px;overflow-y:auto;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3G Pane -->
+        <div class="gen-tab-pane" id="pane-3g">
+          <div class="deepdive-grid">
+            <div class="deepdive-card">
+              <div class="deepdive-header">
+                <span class="gen-badge-tag chip-3g">3G Standard: UMTS / WCDMA / HSPA+</span>
+                <span class="era-tag">Era: 2000s</span>
+              </div>
+              <h3 class="deepdive-title">3G — Third Generation: Mobile Broadband</h3>
+              <p class="deepdive-comm">Wideband CDMA (5 MHz) • Packet Data • Video Calling • Smartphone App Boom</p>
+
+              <div class="specs-grid">
+                <div class="spec-box"><span class="spec-box-label">Chip Rate</span><span class="spec-box-val">3.84 Mcps (5 MHz carrier)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Frequency Band</span><span class="spec-box-val">1.9 – 2.1 GHz (IMT-2000)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Typical Data Rate</span><span class="spec-box-val">2 – 7.2 Mbps (42 Mbps HSPA+)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Latency</span><span class="spec-box-val">~100 – 150 ms</span></div>
+              </div>
+
+              <div class="adv-lim-grid">
+                <div class="adv-box">
+                  <h4>Advantages</h4>
+                  <ul>
+                    <li>Pioneered modern smartphone mobile web</li>
+                    <li>First commercial video calling & apps</li>
+                    <li>Mutual cryptographic authentication</li>
+                  </ul>
+                </div>
+                <div class="lim-box">
+                  <h4>Limitations</h4>
+                  <ul>
+                    <li>High spectrum license auction costs</li>
+                    <li>Cell breathing effect under heavy data load</li>
+                    <li>High mobile handset battery consumption</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive-sim-box">
+              <h4 class="sim-box-title"><i class="fa-solid fa-video" style="color:var(--gen-3g);"></i> 3G Video Telephony & Packet Stream</h4>
+              <p class="sim-box-desc">Visualizes bidirectional packet streams between two mobile devices passing through a NodeB with WCDMA 384 kbps packet buffering.</p>
+              <canvas id="videocall-canvas" class="sim-canvas" style="height:240px;"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4G Pane -->
+        <div class="gen-tab-pane" id="pane-4g">
+          <div class="deepdive-grid">
+            <div class="deepdive-card">
+              <div class="deepdive-header">
+                <span class="gen-badge-tag chip-4g">4G Standard: LTE / LTE-Advanced</span>
+                <span class="era-tag">Era: 2010s</span>
+              </div>
+              <h3 class="deepdive-title">4G — Fourth Generation: All-IP LTE Broadband</h3>
+              <p class="deepdive-comm">Pure Flat All-IP Packet Architecture • OFDMA Downlink • SC-FDMA Uplink • MIMO • VoLTE</p>
+
+              <div class="specs-grid">
+                <div class="spec-box"><span class="spec-box-label">Channel Bandwidth</span><span class="spec-box-val">1.4, 3, 5, 10, 15, 20 MHz (up to 100MHz CA)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Modulation</span><span class="spec-box-val">QPSK, 16-QAM, 64-QAM, 256-QAM</span></div>
+                <div class="spec-box"><span class="spec-box-label">Typical Data Rate</span><span class="spec-box-val">25 – 50 Mbps (1 Gbps LTE-A Cat 16)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Average Latency</span><span class="spec-box-val">~20 – 50 ms (Sub-50ms RTT)</span></div>
+              </div>
+
+              <div class="adv-lim-grid">
+                <div class="adv-box">
+                  <h4>Advantages</h4>
+                  <ul>
+                    <li>Buffer-free HD/4K mobile video streaming</li>
+                    <li>Flat All-IP core completely eliminated circuit switching</li>
+                    <li>VoLTE high-definition voice clarity</li>
+                  </ul>
+                </div>
+                <div class="lim-box">
+                  <h4>Limitations</h4>
+                  <ul>
+                    <li>Severe radio congestion in ultra-dense stadiums</li>
+                    <li>Latency (~35ms) too high for autonomous vehicles</li>
+                    <li>Sub-optimal for billions of low-power IoT nodes</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive-sim-box">
+              <h4 class="sim-box-title"><i class="fa-solid fa-gauge-high" style="color:var(--gen-4g);"></i> 3G vs 4G vs 5G Download Speed Race</h4>
+              <p class="sim-box-desc">Simulate downloading a 1 GB High-Definition video file across generations in real-time.</p>
+              
+              <div style="display:flex;gap:10px;align-items:center;margin-bottom:16px;">
+                <select id="race-file-size" class="calc-unit-select">
+                  <option value="500">500 MB Video Clip</option>
+                  <option value="1000" selected>1.0 GB HD Movie</option>
+                  <option value="4000">4.0 GB 4K Ultra-HD Movie</option>
+                </select>
+                <button class="btn btn-primary" id="race-start-btn" style="padding:8px 18px;">Start Download Race</button>
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
+                    <span><strong>5G mmWave</strong> (1000 Mbps)</span>
+                    <span id="race-time-5g" style="color:var(--gen-5g);">Est: 1.2s</span>
+                    <span id="race-pct-5g" style="font-weight:700;">0%</span>
+                  </div>
+                  <div class="quiz-progress-track"><div id="race-bar-5g" style="height:100%;width:0%;background:var(--gen-5g);transition:width 0.1s linear;"></div></div>
+                </div>
+
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
+                    <span><strong>4G LTE-Advanced</strong> (35 Mbps)</span>
+                    <span id="race-time-4g" style="color:var(--gen-4g);">Est: 3.5 mins</span>
+                    <span id="race-pct-4g" style="font-weight:700;">0%</span>
+                  </div>
+                  <div class="quiz-progress-track"><div id="race-bar-4g" style="height:100%;width:0%;background:var(--gen-4g);transition:width 0.1s linear;"></div></div>
+                </div>
+
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
+                    <span><strong>3G WCDMA</strong> (2 Mbps)</span>
+                    <span id="race-time-3g" style="color:var(--gen-3g);">Est: 45 mins</span>
+                    <span id="race-pct-3g" style="font-weight:700;">0%</span>
+                  </div>
+                  <div class="quiz-progress-track"><div id="race-bar-3g" style="height:100%;width:0%;background:var(--gen-3g);transition:width 0.1s linear;"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5G Pane -->
+        <div class="gen-tab-pane" id="pane-5g">
+          <div class="deepdive-grid">
+            <div class="deepdive-card">
+              <div class="deepdive-header">
+                <span class="gen-badge-tag chip-5g">5G NR (New Radio) Standalone</span>
+                <span class="era-tag">Era: 2020s+</span>
+              </div>
+              <h3 class="deepdive-title">5G — Fifth Generation: Intelligent Ecosystem</h3>
+              <p class="deepdive-comm">Three IMT-2020 Pillars • Network Slicing • Massive MIMO (64T64R) • 3D Beamforming • MEC Edge</p>
+
+              <div class="specs-grid">
+                <div class="spec-box"><span class="spec-box-label">Bandwidth</span><span class="spec-box-val">Up to 100MHz (Sub-6) / 800MHz (mmWave)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Frequency Bands</span><span class="spec-box-val">Low (<1GHz), Mid (3.5GHz), mmWave (28-39GHz)</span></div>
+                <div class="spec-box"><span class="spec-box-label">Theoretical Peak</span><span class="spec-box-val">10 – 20 Gbps (IMT-2020)</span></div>
+                <div class="spec-box"><span class="spec-box-label">URLLC Latency</span><span class="spec-box-val">&lt; 1 ms (Ultra-Reliable 99.999%)</span></div>
+              </div>
+
+              <div style="background:rgba(16,185,129,0.08);border-left:4px solid var(--gen-5g);padding:12px;border-radius:4px;margin-bottom:16px;font-size:0.85rem;">
+                <strong>The 3 Definitive 5G Pillars:</strong><br>
+                1. <strong>eMBB:</strong> Extreme peak data speeds for immersive 8K AR/VR.<br>
+                2. <strong>URLLC:</strong> Mission-critical sub-millisecond latency for autonomous cars & surgery.<br>
+                3. <strong>mMTC:</strong> 1,000,000 IoT sensors per km² for smart municipal infrastructure.
+              </div>
+
+              <div class="adv-lim-grid">
+                <div class="adv-box">
+                  <h4>Advantages</h4>
+                  <ul>
+                    <li>Customized virtual network slicing per service</li>
+                    <li>Massive MIMO spatial beamforming concentrates RF energy</li>
+                    <li>SUCI privacy protects against rogue IMSI catchers</li>
+                  </ul>
+                </div>
+                <div class="lim-box">
+                  <h4>Limitations</h4>
+                  <ul>
+                    <li>mmWave signals suffer severe foliage & wall penetration loss</li>
+                    <li>Requires dense small cell deployment every 150m</li>
+                    <li>High device thermal power dissipation at peak gigabit rates</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="interactive-sim-box">
+              <h4 class="sim-box-title"><i class="fa-solid fa-network-wired" style="color:var(--gen-5g);"></i> Animated 5G Intelligent Ecosystem Canvas</h4>
+              <p class="sim-box-desc">Visualizes 5G gNodeB dynamically synthesizing steerable spatial beams and dedicated network slices to autonomous cars, smart factories, hospitals, and AR/VR headsets.</p>
+              <canvas id="ecosystem-canvas" class="sim-canvas" style="height:320px;"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. GENERATION COMPARISON DASHBOARD ==================== -->
+    <section class="section" id="comparison-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-code-compare"></i> Side-by-Side Analytics</span>
+          <h2 class="section-title">Complete Generation Comparison Dashboard</h2>
+          <p class="section-subtitle">Select any two generations for instant differential comparison, or filter the full 1G-5G architectural matrix.</p>
+        </div>
+
+        <div class="comp-tools-bar">
+          <div class="side-by-side-selectors">
+            <span>Compare:</span>
+            <select id="comp-gen-a" class="select-control">
+              <option value="1G">1G (Analog Voice)</option>
+              <option value="2G">2G (Digital GSM)</option>
+              <option value="3G">3G (Mobile Broadband)</option>
+              <option value="4G" selected>4G (All-IP LTE)</option>
+              <option value="5G">5G (Intelligent Ecosystem)</option>
+            </select>
+            <span>with:</span>
+            <select id="comp-gen-b" class="select-control">
+              <option value="1G">1G (Analog Voice)</option>
+              <option value="2G">2G (Digital GSM)</option>
+              <option value="3G">3G (Mobile Broadband)</option>
+              <option value="4G">4G (All-IP LTE)</option>
+              <option value="5G" selected>5G (Intelligent Ecosystem)</option>
+            </select>
+          </div>
+
+          <div class="search-input-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="matrix-search-input" placeholder="Search comparison matrix (e.g. latency, security)...">
+          </div>
+        </div>
+
+        <!-- Side-by-side cards -->
+        <div class="side-by-side-grid" id="side-by-side-cards"></div>
+
+        <!-- Full Matrix Table -->
+        <div class="table-container">
+          <table class="comparison-table" id="full-matrix-table">
+            <thead>
+              <tr>
+                <th>Feature / Metric</th>
+                <th style="color:var(--gen-1g);">1G</th>
+                <th style="color:var(--gen-2g);">2G</th>
+                <th style="color:var(--gen-3g);">3G</th>
+                <th style="color:var(--gen-4g);">4G</th>
+                <th style="color:var(--gen-5g);">5G</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Generation & Era</td>
+                <td>1980s</td>
+                <td>1990s</td>
+                <td>2000s</td>
+                <td>2010s</td>
+                <td>2020s+</td>
+              </tr>
+              <tr>
+                <td>Communication Type</td>
+                <td>Analog Voice Cellular</td>
+                <td>Digital Voice & Basic Data</td>
+                <td>Mobile Broadband Packet</td>
+                <td>All-IP High-Speed Broadband</td>
+                <td>Intelligent Multi-Service Ecosystem</td>
+              </tr>
+              <tr>
+                <td>Main Services</td>
+                <td>Voice telephony only</td>
+                <td>Digital voice, SMS text, WAP</td>
+                <td>Mobile web, video calling, apps</td>
+                <td>HD 4K streaming, VoLTE, cloud apps</td>
+                <td>eMBB, URLLC, mMTC, Slicing</td>
+              </tr>
+              <tr>
+                <td>Typical Data Rate</td>
+                <td>None (~2.4 kbps)</td>
+                <td>9.6 – 64 kbps (170 kbps EDGE)</td>
+                <td>384 kbps – 7.2 Mbps (21 Mbps HSPA+)</td>
+                <td>25 – 50 Mbps</td>
+                <td>150 – 1000+ Mbps</td>
+              </tr>
+              <tr>
+                <td>Theoretical Peak</td>
+                <td>2.4 kbps</td>
+                <td>384 kbps (EDGE)</td>
+                <td>42 Mbps (DC-HSPA+)</td>
+                <td>1 Gbps (LTE-Advanced)</td>
+                <td>10 – 20 Gbps (IMT-2020)</td>
+              </tr>
+              <tr>
+                <td>Average Latency</td>
+                <td>~500 ms (Call Setup)</td>
+                <td>~300 – 800 ms</td>
+                <td>~100 – 150 ms</td>
+                <td>~20 – 50 ms</td>
+                <td>&lt;1 – 5 ms (URLLC &lt; 1ms)</td>
+              </tr>
+              <tr>
+                <td>Major Technology</td>
+                <td>AMPS, NMT, TACS</td>
+                <td>GSM, IS-95 CDMA, GPRS</td>
+                <td>WCDMA, UMTS, EV-DO, HSPA</td>
+                <td>LTE, LTE-A, OFDMA, MIMO</td>
+                <td>5G NR, Massive MIMO, Slicing</td>
+              </tr>
+              <tr>
+                <td>Multiple Access</td>
+                <td>FDMA</td>
+                <td>TDMA / CDMA</td>
+                <td>WCDMA</td>
+                <td>OFDMA (DL) / SC-FDMA (UL)</td>
+                <td>Scalable OFDMA (Dynamic TDD)</td>
+              </tr>
+              <tr>
+                <td>Frequency Bands</td>
+                <td>800 – 900 MHz</td>
+                <td>850, 900, 1800, 1900 MHz</td>
+                <td>1.9 – 2.1 GHz</td>
+                <td>700 MHz – 2.6 GHz</td>
+                <td>Sub-1GHz, 3.5GHz, 28-39GHz mmWave</td>
+              </tr>
+              <tr>
+                <td>Core Switching</td>
+                <td>Circuit Switching</td>
+                <td>Circuit (Voice) + Packet (2.5G)</td>
+                <td>Hybrid Circuit / Packet Core</td>
+                <td>All-IP Packet Switched (EPC)</td>
+                <td>Cloud-Native Service-Based (SBA)</td>
+              </tr>
+              <tr>
+                <td>Device Density</td>
+                <td>Few per cell</td>
+                <td>Thousands / cell</td>
+                <td>Tens of thousands / cell</td>
+                <td>~100,000 devices / km²</td>
+                <td>1,000,000 devices / km² (mMTC)</td>
+              </tr>
+              <tr>
+                <td>Security Architecture</td>
+                <td>None; open analog</td>
+                <td>A5/1 cipher, SIM card auth</td>
+                <td>Mutual authentication, KASUMI</td>
+                <td>EPS-AKA, 128/256-bit AES, IPsec</td>
+                <td>SUCI Privacy, Zero Trust, 256-bit</td>
+              </tr>
+              <tr>
+                <td>Major Innovation</td>
+                <td>Cellular frequency reuse</td>
+                <td>Digital voice, SMS & SIM cards</td>
+                <td>Mobile broadband & Smartphone apps</td>
+                <td>Flat All-IP core & HD streaming</td>
+                <td>Network slicing, URLLC & Massive IoT</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. DATA RATE & LATENCY VISUALIZERS ==================== -->
+    <section class="section" id="metrics-section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-chart-line"></i> Performance Metrics</span>
+          <h2 class="section-title">Data Rate & Latency Evolution</h2>
+          <p class="section-subtitle">Visualizing the 10,000,000× explosion in throughput and the reduction of latency down to the single-digit millisecond scale.</p>
+        </div>
+
+        <div class="deepdive-grid">
+          <!-- Logarithmic Data Rate Chart -->
+          <div class="interactive-sim-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <h4 class="sim-box-title" style="margin:0;"><i class="fa-solid fa-chart-simple" style="color:var(--accent-cyan);"></i> Data Rate Evolution (Logarithmic Scale)</h4>
+              <button class="preset-chip-btn" id="datarate-toggle">Showing: Typical Rates</button>
+            </div>
+            <p class="sim-box-desc">From 2.4 kbps analog acoustic couplers to 20 Gbps millimeter-wave beams. Plotted logarithmically so differences across four decades remain clear.</p>
+            <canvas id="datarate-canvas" class="sim-canvas" style="height:320px;"></canvas>
+            <div style="margin-top:14px;padding:12px;background:rgba(255,255,255,0.03);border-left:3px solid var(--accent-amber);border-radius:4px;font-size:0.8rem;color:var(--text-secondary);">
+              <strong>Academic Footnote:</strong> Data rates vary significantly by technology, deployment, spectrum bandwidth, network load, and implementation. Values shown should be treated as representative rather than universal.
+            </div>
+          </div>
+
+          <!-- Latency & Vehicle Braking Demonstration -->
+          <div class="interactive-sim-box">
+            <h4 class="sim-box-title"><i class="fa-solid fa-stopwatch" style="color:var(--accent-rose);"></i> Latency Impact on Autonomous Vehicles (C-V2X)</h4>
+            <p class="sim-box-desc">Demonstrates why sub-millisecond latency is mission-critical: At 100 km/h, a 50 ms delay causes a car to travel nearly 1.4 meters before emergency braking engages!</p>
+
+            <div style="background:rgba(0,0,0,0.3);padding:20px;border-radius:var(--radius-lg);margin-bottom:20px;">
+              <!-- 4G Car -->
+              <div style="margin-bottom:24px;">
+                <div style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:6px;">
+                  <span><strong>4G LTE Connection</strong> (~50 ms Latency)</span>
+                  <span id="dist-4g" style="color:var(--accent-rose);font-weight:700;">0.00 m</span>
+                </div>
+                <div style="height:40px;background:rgba(255,255,255,0.05);border-radius:6px;position:relative;overflow:hidden;border:1px dashed rgba(255,255,255,0.15);">
+                  <div id="car-4g" style="position:absolute;left:10px;top:6px;font-size:1.4rem;">🚗</div>
+                  <div style="position:absolute;right:15px;top:8px;font-size:0.8rem;color:var(--accent-rose);">⚠️ Hazard</div>
+                </div>
+              </div>
+
+              <!-- 5G Car -->
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:6px;">
+                  <span><strong>5G URLLC Connection</strong> (&lt; 1 ms Latency)</span>
+                  <span id="dist-5g" style="color:var(--accent-emerald);font-weight:700;">0.00 m</span>
+                </div>
+                <div style="height:40px;background:rgba(255,255,255,0.05);border-radius:6px;position:relative;overflow:hidden;border:1px dashed rgba(255,255,255,0.15);">
+                  <div id="car-5g" style="position:absolute;left:10px;top:6px;font-size:1.4rem;">🏎️</div>
+                  <div style="position:absolute;right:15px;top:8px;font-size:0.8rem;color:var(--accent-emerald);">🛑 Safe Stop</div>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" id="latency-test-btn" style="width:100%;">
+              <i class="fa-solid fa-play"></i> Trigger Emergency Hazard Simulation (100 km/h)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. FREQUENCY & SPECTRUM VISUALIZER ==================== -->
+    <section class="section" id="spectrum-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-wave-square"></i> Electromagnetic Spectrum</span>
+          <h2 class="section-title">Frequency & Wavelength Visualizer</h2>
+          <p class="section-subtitle">Move the slider to dynamically observe the inverse law <strong>λ = c / f</strong> and its impact on antenna size and obstacle penetration.</p>
+        </div>
+
+        <div class="calc-card" style="max-width:850px;margin:0 auto;">
+          <div style="margin-bottom:20px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <label for="spectrum-slider" style="font-weight:700;font-size:0.95rem;">Drag Carrier Frequency (f):</label>
+              <span id="spectrum-freq-val" style="font-size:1.2rem;font-weight:800;color:var(--accent-cyan);">3.5 GHz</span>
+            </div>
+            <input type="range" id="spectrum-slider" min="0.8" max="60" step="0.2" value="3.5" style="width:100%;cursor:pointer;">
+          </div>
+
+          <canvas id="spectrum-canvas" class="sim-canvas" style="height:180px;margin-bottom:20px;"></canvas>
+
+          <div class="calc-results-box" style="margin:0 0 20px 0;">
+            <div class="calc-result-item">
+              <span class="res-label">Free-Space Wavelength (λ)</span>
+              <span class="res-value" id="spectrum-lambda-val">8.57 cm</span>
+            </div>
+            <div class="calc-result-item">
+              <span class="res-label">Spectrum Layer</span>
+              <span class="res-value" id="spectrum-band-val" style="font-size:1rem;color:var(--accent-amber);">Mid-Band C-Band</span>
+            </div>
+            <div class="calc-result-item">
+              <span class="res-label">Wall Penetration</span>
+              <span class="res-value" id="spectrum-penetration-val" style="font-size:0.9rem;color:var(--text-primary);">Moderate</span>
+            </div>
+          </div>
+
+          <p style="font-size:0.85rem;color:var(--text-secondary);line-height:1.6;">
+            <strong>Fundamental Physical Trade-Off:</strong> Low frequencies (e.g. 700 MHz, λ ≈ 43 cm) travel tens of kilometers and penetrate concrete walls effortlessly, but offer narrow bandwidth. High mmWave frequencies (e.g. 28 GHz, λ ≈ 10.7 mm) provide multi-gigabit bandwidth but suffer severe atmospheric attenuation and cannot pass through windows or trees.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. WIRELESS BASICS: SIGNAL FLOW ==================== -->
+    <section class="section" id="signalflow-section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> Fundamental Signal Flow</span>
+          <h2 class="section-title">End-to-End Wireless Communication Chain</h2>
+          <p class="section-subtitle">Follow information as it travels from Information Source through Transmitter, Physical Channel (AWGN & Fading), and Receiver.</p>
+        </div>
+
+        <div class="interactive-sim-box" style="max-width:900px;margin:0 auto;">
+          <canvas id="signalflow-canvas" class="sim-canvas" style="height:240px;margin-bottom:20px;"></canvas>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;font-size:0.85rem;">
+            <div style="background:rgba(56,189,248,0.08);border-left:3px solid var(--accent-cyan);padding:10px;border-radius:4px;">
+              <strong style="color:var(--accent-cyan);">1. Transmitter Chain:</strong> Source Encoding compresses data, Channel Encoding adds error-correcting parity bits, and Digital Modulation (QPSK/QAM) translates bits onto high-frequency carrier waves.
+            </div>
+            <div style="background:rgba(245,158,11,0.08);border-left:3px solid var(--accent-amber);padding:10px;border-radius:4px;">
+              <strong style="color:var(--accent-amber);">2. Wireless Channel:</strong> Signals propagate through space encountering free-space loss, multipath reflection, diffraction around obstacles, Doppler shifts, and thermal AWGN noise.
+            </div>
+            <div style="background:rgba(16,185,129,0.08);border-left:3px solid var(--accent-emerald);padding:10px;border-radius:4px;">
+              <strong style="color:var(--accent-emerald);">3. Receiver Chain:</strong> Antenna captures faint microvolt signals, Low Noise Amplifier (LNA) boosts signal, Demodulator decodes symbols, and Channel Decoder recovers original bits.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. WORKING CALCULATORS ==================== -->
+    <section class="section" id="calculators-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-calculator"></i> Mathematical Tools</span>
+          <h2 class="section-title">Working Wireless Engineering Calculators</h2>
+          <p class="section-subtitle">Real working computational engines with complete step-by-step mathematical derivations and interactive dynamic charts.</p>
+        </div>
+
+        <div class="sim-cards-grid">
+          <!-- 1. FSPL Calculator -->
+          <div class="calc-card" id="fspl-calc-card">
+            <h3 style="font-size:1.3rem;margin-bottom:6px;display:flex;align-items:center;gap:8px;">
+              <i class="fa-solid fa-broadcast-tower" style="color:var(--accent-cyan);"></i> Free-Space Path Loss (FSPL) Calculator
+            </h3>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:16px;">
+              Calculates electromagnetic attenuation in free space using the Friis Transmission Formula: <code>FSPL(dB) = 32.44 + 20·log₁₀(d_km) + 20·log₁₀(f_MHz)</code>.
+            </p>
+
+            <div class="calc-form-row">
+              <div class="calc-input-group">
+                <label>Carrier Frequency (f):</label>
+                <div class="calc-field-flex">
+                  <input type="number" id="fspl-freq" class="calc-input" value="1800" step="10">
+                  <select id="fspl-freq-unit" class="calc-unit-select">
+                    <option value="MHz" selected>MHz</option>
+                    <option value="GHz">GHz</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="calc-input-group">
+                <label>Distance between Tx & Rx (d):</label>
+                <div class="calc-field-flex">
+                  <input type="number" id="fspl-dist" class="calc-input" value="1.0" step="0.1">
+                  <select id="fspl-dist-unit" class="calc-unit-select">
+                    <option value="km" selected>km</option>
+                    <option value="m">meters</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Optional Link Budget Inputs -->
+            <div class="calc-form-row" style="font-size:0.85rem;">
+              <div class="calc-input-group">
+                <label>Tx Power (Pt in dBm):</label>
+                <input type="number" id="fspl-tx-power" class="calc-input" value="43" placeholder="43 dBm (20W)">
+              </div>
+              <div class="calc-input-group">
+                <label>Antenna Gains (Gt + Gr in dBi):</label>
+                <div class="calc-field-flex">
+                  <input type="number" id="fspl-tx-gain" class="calc-input" value="15" placeholder="Tx Gain">
+                  <input type="number" id="fspl-rx-gain" class="calc-input" value="0" placeholder="Rx Gain">
+                </div>
+              </div>
+            </div>
+
+            <div class="presets-row">
+              <span style="font-size:0.75rem;color:var(--text-muted);">Presets:</span>
+              <button class="preset-chip-btn fspl-preset-btn" data-freq="850" data-unit="MHz">1G AMPS (850 MHz)</button>
+              <button class="preset-chip-btn fspl-preset-btn" data-freq="900" data-unit="MHz">2G GSM (900 MHz)</button>
+              <button class="preset-chip-btn fspl-preset-btn" data-freq="2100" data-unit="MHz">3G UMTS (2.1 GHz)</button>
+              <button class="preset-chip-btn fspl-preset-btn" data-freq="1800" data-unit="MHz">4G LTE (1.8 GHz)</button>
+              <button class="preset-chip-btn fspl-preset-btn" data-freq="3.5" data-unit="GHz">5G C-Band (3.5 GHz)</button>
+              <button class="preset-chip-btn fspl-preset-btn" data-freq="28" data-unit="GHz">5G mmWave (28 GHz)</button>
+            </div>
+
+            <button class="btn btn-primary" id="fspl-calc-btn" style="width:100%;margin-bottom:16px;">
+              <i class="fa-solid fa-calculator"></i> Calculate Path Loss & Link Budget
+            </button>
+
+            <div class="calc-results-box">
+              <div class="calc-result-item">
+                <span class="res-label">Free-Space Path Loss</span>
+                <span class="res-value" id="fspl-result-value">-- dB</span>
+              </div>
+              <div class="calc-result-item">
+                <span class="res-label">Received Power (Prx)</span>
+                <span class="res-value" id="fspl-pr-value" style="color:var(--accent-emerald);">-- dBm</span>
+              </div>
+              <div class="calc-result-item">
+                <span class="res-label">Received Power (Watts)</span>
+                <span class="res-value" id="fspl-pr-watts" style="font-size:1rem;color:var(--accent-amber);">-- µW</span>
+              </div>
+            </div>
+
+            <canvas id="fspl-chart-canvas" class="sim-canvas" style="height:220px;"></canvas>
+
+            <div class="math-steps-box" id="fspl-step-breakdown"></div>
+          </div>
+
+          <!-- 2. Radio Frequency Calculator -->
+          <div class="calc-card" id="rf-calc-card">
+            <h3 style="font-size:1.3rem;margin-bottom:6px;display:flex;align-items:center;gap:8px;">
+              <i class="fa-solid fa-wave-square" style="color:var(--accent-purple);"></i> Radio Frequency ↔ Wavelength Calculator
+            </h3>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:16px;">
+              Bi-directional conversion between Frequency and Wavelength using the speed of light constant: <code>c = 299,792,458 m/s</code>.
+            </p>
+
+            <div class="calc-input-group" style="margin-bottom:16px;">
+              <label>Calculation Mode:</label>
+              <select id="rf-calc-mode" class="calc-unit-select" style="width:100%;">
+                <option value="f_to_lambda">Convert Frequency (f) ➔ Wavelength (λ)</option>
+                <option value="lambda_to_f">Convert Wavelength (λ) ➔ Frequency (f)</option>
+              </select>
+            </div>
+
+            <div class="calc-input-group" style="margin-bottom:16px;">
+              <label id="rf-input-label">Enter Frequency (f):</label>
+              <div class="calc-field-flex">
+                <input type="number" id="rf-input-val" class="calc-input" value="3500" step="any">
+                <select id="rf-input-unit" class="calc-unit-select"></select>
+              </div>
+            </div>
+
+            <div class="presets-row">
+              <span style="font-size:0.75rem;color:var(--text-muted);">Presets:</span>
+              <button class="preset-chip-btn rf-preset-btn" data-val="900" data-unit="MHz">900 MHz (GSM)</button>
+              <button class="preset-chip-btn rf-preset-btn" data-val="2.4" data-unit="GHz">2.4 GHz (Wi-Fi)</button>
+              <button class="preset-chip-btn rf-preset-btn" data-val="3.5" data-unit="GHz">3.5 GHz (5G Mid)</button>
+              <button class="preset-chip-btn rf-preset-btn" data-val="28" data-unit="GHz">28 GHz (5G mmWave)</button>
+              <button class="preset-chip-btn rf-preset-btn" data-val="60" data-unit="GHz">60 GHz (V-Band)</button>
+            </div>
+
+            <button class="btn btn-primary" id="rf-calc-btn" style="width:100%;margin-bottom:16px;">
+              <i class="fa-solid fa-bolt"></i> Compute Wavelength & Antenna Dimensions
+            </button>
+
+            <div class="calc-results-box">
+              <div class="calc-result-item">
+                <span class="res-label">Free-Space Wavelength (λ)</span>
+                <span class="res-value" id="rf-lambda-result">--</span>
+              </div>
+              <div class="calc-result-item">
+                <span class="res-label">Calculated Frequency</span>
+                <span class="res-value" id="rf-freq-result" style="color:var(--accent-purple);">--</span>
+              </div>
+              <div class="calc-result-item">
+                <span class="res-label">λ/4 Quarter-Wave Monopole</span>
+                <span class="res-value" id="rf-antenna-size" style="font-size:1rem;color:var(--accent-emerald);">--</span>
+              </div>
+              <div class="calc-result-item">
+                <span class="res-label">ITU Spectrum Designation</span>
+                <span class="res-value" id="rf-band-badge" style="font-size:0.85rem;color:var(--text-primary);">--</span>
+              </div>
+            </div>
+
+            <div class="math-steps-box" id="rf-step-breakdown"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 11. PHYSICAL & ARCHITECTURAL SIMULATORS ==================== -->
+    <section class="section" id="simulators-section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-flask-vial"></i> Virtual Wireless Laboratory</span>
+          <h2 class="section-title">Physical Channel & Network Simulators</h2>
+          <p class="section-subtitle">Real-time HTML5 Canvas interactive simulations demonstrating propagation physics, multipath fading, noise, beamforming, and short-range technologies.</p>
+        </div>
+
+        <div class="sim-cards-grid">
+          <!-- 1. Wave Propagation Simulator -->
+          <div class="interactive-sim-box" id="propagation-sim-card">
+            <h4 class="sim-box-title"><i class="fa-solid fa-water"></i> Wave Propagation Simulator</h4>
+            <p class="sim-box-desc">Choose between the four primary electromagnetic propagation mechanisms:</p>
+            <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;">
+              <button class="preset-chip-btn prop-mode-btn active" data-mode="reflection">Reflection</button>
+              <button class="preset-chip-btn prop-mode-btn" data-mode="diffraction">Diffraction (Knife-Edge)</button>
+              <button class="preset-chip-btn prop-mode-btn" data-mode="scattering">Scattering</button>
+              <button class="preset-chip-btn prop-mode-btn" data-mode="los">Line-of-Sight</button>
+            </div>
+            <canvas id="propagation-canvas" class="sim-canvas" style="height:260px;"></canvas>
+          </div>
+
+          <!-- 2. Multipath Fading Simulator -->
+          <div class="interactive-sim-box" id="fading-sim-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <h4 class="sim-box-title" style="margin:0;"><i class="fa-solid fa-chart-area" style="color:var(--accent-amber);"></i> Multipath Fading Channel (Rayleigh / Rician)</h4>
+              <select id="fading-model" class="calc-unit-select" style="font-size:0.8rem;padding:4px 8px;">
+                <option value="rayleigh">Rayleigh Fading (NLOS)</option>
+                <option value="rician">Rician Fading (Strong LOS)</option>
+              </select>
+            </div>
+            <p class="sim-box-desc">Signals arriving via multiple paths interfere constructively or destructively. Adjust mobile user velocity to observe Doppler spread:</p>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <label for="fading-speed" style="font-size:0.8rem;">Mobile Speed:</label>
+              <input type="range" id="fading-speed" min="5" max="150" value="50" style="flex:1;">
+              <span id="fading-rss-val" style="font-size:0.9rem;font-weight:700;color:var(--accent-amber);">-65.0 dBm</span>
+            </div>
+            <canvas id="fading-canvas" class="sim-canvas" style="height:200px;"></canvas>
+            <div style="display:flex;justify-content:space-between;font-size:0.75rem;margin-top:6px;color:var(--text-muted);">
+              <span>Status: <strong id="fading-status-val" style="color:var(--accent-emerald);">Normal Channel</strong></span>
+              <span>Doppler Spread fd = v / λ</span>
+            </div>
+          </div>
+
+          <!-- 3. Noise & Interference Analyzer -->
+          <div class="interactive-sim-box" id="noise-analyzer-card">
+            <h4 class="sim-box-title"><i class="fa-solid fa-wave-square" style="color:var(--accent-rose);"></i> Live Noise & Interference Oscilloscope</h4>
+            <p class="sim-box-desc">Simulates three live waveforms: Clean Carrier, Signal + AWGN Thermal Noise, and Signal + Noise + Co-Channel Interference:</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;">
+              <div>
+                <label for="noise-level" style="font-size:0.75rem;">Noise Level (AWGN):</label>
+                <input type="range" id="noise-level" min="0" max="100" value="25" style="width:100%;">
+              </div>
+              <div>
+                <label for="inter-level" style="font-size:0.75rem;">Co-Channel Interference:</label>
+                <input type="range" id="inter-level" min="0" max="100" value="15" style="width:100%;">
+              </div>
+            </div>
+            <canvas id="noise-canvas" class="sim-canvas" style="height:240px;"></canvas>
+            <div style="display:flex;justify-content:space-around;font-size:0.85rem;margin-top:8px;">
+              <span>Signal-to-Noise Ratio (SNR): <strong id="analyzer-snr-val" style="color:var(--accent-cyan);">14.2 dB</strong></span>
+              <span>SINR: <strong id="analyzer-sinr-val" style="color:var(--accent-rose);">11.9 dB</strong></span>
+            </div>
+          </div>
+
+          <!-- 4. Antenna Radiation Pattern Visualizer -->
+          <div class="interactive-sim-box" id="antenna-sim-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <h4 class="sim-box-title" style="margin:0;"><i class="fa-solid fa-bullseye" style="color:var(--accent-emerald);"></i> Antenna Radiation Pattern</h4>
+              <select id="antenna-type" class="calc-unit-select" style="font-size:0.8rem;padding:4px 8px;">
+                <option value="omni">Omnidirectional (Dipole)</option>
+                <option value="directional">Directional (5G Beamforming)</option>
+              </select>
+            </div>
+            <p class="sim-box-desc">Compares standard 360° omnidirectional dipole pattern against 5G Massive MIMO steerable high-gain directional beams.</p>
+            <canvas id="antenna-canvas" class="sim-canvas" style="height:260px;"></canvas>
+          </div>
+
+          <!-- 5. Wireless Coverage Map Simulator -->
+          <div class="interactive-sim-box" id="coverage-sim-card">
+            <h4 class="sim-box-title"><i class="fa-solid fa-map-location-dot" style="color:var(--accent-cyan);"></i> Cellular Coverage Map & Obstacle Shadowing</h4>
+            <p class="sim-box-desc">Observe signal attenuation heat contours and RF shadows cast by high-rise urban buildings as transmit power changes.</p>
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+              <label for="coverage-power" style="font-size:0.8rem;">Base Station RF Power:</label>
+              <input type="range" id="coverage-power" min="10" max="60" value="40" style="flex:1;">
+            </div>
+            <canvas id="coveragemap-canvas" class="sim-canvas" style="height:260px;"></canvas>
+          </div>
+
+          <!-- 6. Signal Strength Rail Simulator -->
+          <div class="interactive-sim-box" id="rail-sim-card">
+            <h4 class="sim-box-title"><i class="fa-solid fa-mobile-screen" style="color:var(--accent-emerald);"></i> Signal Strength (dBm) vs Distance Rail</h4>
+            <p class="sim-box-desc">Drag the virtual smartphone away from the cell site (0 to 5,000 meters) to observe signal bars and received power degrade:</p>
+            <input type="range" id="signal-rail" min="10" max="5000" step="20" value="500" style="width:100%;margin-bottom:14px;">
+            <div style="background:rgba(0,0,0,0.3);padding:16px;border-radius:var(--radius-md);display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;text-align:center;">
+              <div>
+                <span style="font-size:0.75rem;color:var(--text-muted);display:block;">Distance</span>
+                <strong id="signal-dist-txt" style="color:var(--text-primary);font-size:1.1rem;">500 meters</strong>
+              </div>
+              <div>
+                <span style="font-size:0.75rem;color:var(--text-muted);display:block;">Received Signal</span>
+                <strong id="signal-dbm-txt" style="color:var(--accent-cyan);font-size:1.1rem;">-84.0 dBm</strong>
+              </div>
+              <div>
+                <span style="font-size:0.75rem;color:var(--text-muted);display:block;">Indicator</span>
+                <span id="signal-bars-txt" style="font-size:1.2rem;">📶📶📶📶</span>
+              </div>
+            </div>
+            <div style="text-align:center;margin-top:10px;font-size:0.85rem;">
+              Quality: <strong id="signal-status-txt" style="color:var(--accent-emerald);">Good Signal</strong>
+            </div>
+          </div>
+
+          <!-- 7. Wi-Fi Spectrum Analyzer Simulation -->
+          <div class="interactive-sim-box" id="wifi-sim-card">
+            <h4 class="sim-box-title"><i class="fa-solid fa-wifi" style="color:var(--accent-cyan);"></i> Simulated Wi-Fi Spectrum Analyzer (2.4 GHz)</h4>
+            <p class="sim-box-desc">Educational simulation illustrating channel overlaps across channels 1 to 14 and why 1, 6, and 11 are non-interfering channels.</p>
+            <canvas id="wifi-canvas" class="sim-canvas" style="height:210px;"></canvas>
+            <div style="font-size:0.75rem;color:var(--text-muted);margin-top:6px;text-align:center;">
+              * Educational RF simulation for demonstration; not a hardware scan of physical Wi-Fi interfaces.
+            </div>
+          </div>
+
+          <!-- 8. Bluetooth Demonstration -->
+          <div class="interactive-sim-box" id="bluetooth-sim-card">
+            <h4 class="sim-box-title"><i class="fa-brands fa-bluetooth-b" style="color:#3b82f6;"></i> Bluetooth Low Energy (BLE) State Machine</h4>
+            <p class="sim-box-desc">Step through Inquiry, Mutual PIN pairing, GATT service discovery, and data packet transfer.</p>
+            <button class="btn btn-primary" id="bt-pair-btn" style="width:100%;margin-bottom:12px;">
+              <i class="fa-solid fa-link"></i> Simulate Bluetooth Pairing & Transfer
+            </button>
+            <div id="bt-log" style="background:rgba(0,0,0,0.3);padding:12px;border-radius:6px;min-height:120px;font-size:0.85rem;line-height:1.7;">
+              <div class="log-entry">Click button above to initiate Bluetooth link.</div>
+            </div>
+          </div>
+
+          <!-- 9. Zigbee Smart Home Mesh Simulator -->
+          <div class="interactive-sim-box" id="zigbee-sim-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <h4 class="sim-box-title" style="margin:0;"><i class="fa-solid fa-house-signal" style="color:var(--accent-emerald);"></i> Zigbee Smart Home Mesh Network</h4>
+              <button class="preset-chip-btn" id="zigbee-fail-btn" style="color:var(--accent-rose);border-color:var(--accent-rose);">Simulate Router 1 Failure</button>
+            </div>
+            <p class="sim-box-desc">Demonstrates IEEE 802.15.4 self-healing mesh: When Router 1 fails, packets dynamically reroute through Router 2 without dropping sensor links.</p>
+            <canvas id="zigbee-canvas" class="sim-canvas" style="height:220px;"></canvas>
+          </div>
+
+          <!-- 10. Satellite Communication Simulation -->
+          <div class="interactive-sim-box" id="satellite-sim-card">
+            <h4 class="sim-box-title"><i class="fa-solid fa-satellite" style="color:var(--accent-purple);"></i> Satellite Orbital Link (LEO vs GEO)</h4>
+            <p class="sim-box-desc">Visualizes uplink frequency (14 GHz) and downlink frequency (11 GHz) with physical propagation latency over 550 km orbit.</p>
+            <canvas id="satellite-canvas" class="sim-canvas" style="height:220px;"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 12. REAL-WORLD APPLICATIONS EXPLORER ==================== -->
+    <section class="section" id="applications-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-globe"></i> Global Vertical Industries</span>
+          <h2 class="section-title">Real-World Applications Explorer</h2>
+          <p class="section-subtitle">Discover how each generation unlocked revolutionary socio-economic applications across healthcare, smart cities, and autonomous transportation.</p>
+        </div>
+
+        <div class="apps-filters-bar">
+          <button class="app-filter-btn active" data-cat="all">All (12 Verticals)</button>
+          <button class="app-filter-btn" data-cat="healthcare">Healthcare</button>
+          <button class="app-filter-btn" data-cat="autonomous">Autonomous Vehicles</button>
+          <button class="app-filter-btn" data-cat="cities">Smart Cities</button>
+          <button class="app-filter-btn" data-cat="industry">Industry 4.0</button>
+          <button class="app-filter-btn" data-cat="entertainment">Cloud Gaming & AR</button>
+          <button class="app-filter-btn" data-cat="emergency">Public Safety</button>
+          <button class="app-filter-btn" data-cat="agriculture">Smart Agriculture</button>
+        </div>
+
+        <div class="applications-grid" id="applications-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 13. ADVANTAGES & CHALLENGES ==================== -->
+    <section class="section" id="adv-challenges-section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-scale-balanced"></i> Trade-Off Analysis</span>
+          <h2 class="section-title">Wireless Advantages & Technical Challenges</h2>
+          <p class="section-subtitle">Balancing untethered mobility against the rigid physical constraints of the electromagnetic channel.</p>
+        </div>
+
+        <div class="deepdive-grid">
+          <div class="deepdive-card" style="border-top: 4px solid var(--accent-emerald);">
+            <h3 style="color:var(--accent-emerald);margin-bottom:16px;display:flex;align-items:center;gap:10px;">
+              <i class="fa-solid fa-circle-check"></i> Foundational Advantages
+            </h3>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:14px;">
+              <li><strong>Pervasive Mobility:</strong> Untethered communication enables voice, telemetry, and high-speed data while traveling at 350+ km/h in bullet trains.</li>
+              <li><strong>Rapid Infrastructure Scalability:</strong> Cellular base stations connect millions of subscribers in hours without digging optical trenches to every doorstep.</li>
+              <li><strong>Massive Sensor Density:</strong> Connects up to 1,000,000 IoT devices per square kilometer, enabling smart grids and automated smart cities.</li>
+              <li><strong>Economic & Societal Transformation:</strong> Powers gig-economy transportation, remote medicine, and universal mobile financial banking.</li>
+            </ul>
+          </div>
+
+          <div class="deepdive-card" style="border-top: 4px solid var(--accent-rose);">
+            <h3 style="color:var(--accent-rose);margin-bottom:16px;display:flex;align-items:center;gap:10px;">
+              <i class="fa-solid fa-triangle-exclamation"></i> Critical Physical Challenges
+            </h3>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:14px;">
+              <li><strong>Shannon Capacity Ceiling:</strong> Maximum channel throughput is strictly bounded by bandwidth and signal-to-noise ratio: <code>C = B · log₂(1 + SNR)</code>.</li>
+              <li><strong>High-Frequency Attenuation:</strong> Millimeter-wave signals suffer intense free-space loss and are blocked by human bodies, foliage, and rain.</li>
+              <li><strong>Multipath Deep Fades:</strong> Destructive phase interference can abruptly drop received signal power by 30-40 dB within centimeters.</li>
+              <li><strong>Finite Spectrum Scarcity:</strong> Radio frequency spectrum is an exhaustible natural resource requiring complex regulatory licensing and cognitive sharing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 14. SECURITY EVOLUTION ==================== -->
+    <section class="section" id="security-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-shield-halved"></i> Cryptographic Evolution</span>
+          <h2 class="section-title">Cellular Security Architecture (1G to 5G)</h2>
+          <p class="section-subtitle">How mobile networks evolved from open unencrypted analog radio waves to quantum-resistant Zero Trust cloud-native architectures.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:20px;">
+          <div class="spec-box" style="border-top:3px solid var(--gen-1g);padding:20px;">
+            <h4 style="color:var(--gen-1g);margin-bottom:8px;">1G: Zero Security</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Analog signals broadcasted in cleartext. Anyone with a police scanner could eavesdrop on calls. Criminals cloned Electronic Serial Numbers (ESN) with zero authentication.</p>
+          </div>
+          <div class="spec-box" style="border-top:3px solid var(--gen-2g);padding:20px;">
+            <h4 style="color:var(--gen-2g);margin-bottom:8px;">2G: SIM & A5/1 Cipher</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Introduced SIM card subscriber authentication and A5/1 radio-link encryption. However, unidirectional auth allowed rogue IMSI Catchers ('Stingrays') to spoof towers.</p>
+          </div>
+          <div class="spec-box" style="border-top:3px solid var(--gen-3g);padding:20px;">
+            <h4 style="color:var(--gen-3g);margin-bottom:8px;">3G: Mutual USIM Auth</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Introduced mutual authentication: Device verifies network AND network verifies device. Upgraded to 128-bit KASUMI block cipher and USIM application.</p>
+          </div>
+          <div class="spec-box" style="border-top:3px solid var(--gen-4g);padding:20px;">
+            <h4 style="color:var(--gen-4g);margin-bottom:8px;">4G: EPS-AKA & AES</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Evolved Packet System AKA authentication, 128/256-bit AES, and SNOW 3G algorithms. IPsec tunneling protected all backhaul fiber connections between eNodeB and Core.</p>
+          </div>
+          <div class="spec-box" style="border-top:3px solid var(--gen-5g);padding:20px;">
+            <h4 style="color:var(--gen-5g);margin-bottom:8px;">5G: SUCI & Zero Trust</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Defeated IMSI Catchers via Subscription Concealed Identifier (SUCI) public-key encryption over the air. Strict Zero Trust architecture and cryptographic slice isolation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 15. AI & MACHINE LEARNING IN WIRELESS ==================== -->
+    <section class="section" id="ai-wireless" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-robot"></i> AI-Native Wireless</span>
+          <h2 class="section-title">Artificial Intelligence in Wireless Communication</h2>
+          <p class="section-subtitle">Discover how Deep Learning, Cognitive Radio, and Autonomous Schedulers transform next-generation mobile networks.</p>
+        </div>
+
+        <div class="ai-section-grid">
+          <!-- Chatbot Assistant -->
+          <div class="chatbot-card">
+            <div class="chatbot-header">
+              <div class="bot-info">
+                <div class="bot-icon"><i class="fa-solid fa-microchip"></i></div>
+                <div>
+                  <strong style="font-size:0.95rem;display:block;">AI 5G Network Assistant</strong>
+                  <span class="bot-status-tag">Local Knowledge Engine Active</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-messages-body" id="chat-messages"></div>
+
+            <div class="chat-prompt-chips">
+              <button class="chat-chip">✨ What is 5G URLLC?</button>
+              <button class="chat-chip">💡 Explain Rayleigh Fading</button>
+              <button class="chat-chip">🚀 How does Beamforming work?</button>
+              <button class="chat-chip">❓ Why was 1G insecure?</button>
+              <button class="chat-chip">🔬 What is Network Slicing?</button>
+            </div>
+
+            <div class="chat-input-bar">
+              <input type="text" id="chat-input" placeholder="Ask about 1G-5G, fading, noise, MIMO, or network slicing...">
+              <button class="chat-send-btn" id="chat-send-btn" title="Send Message"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+          </div>
+
+          <!-- ML Classifiers and Optimization Simulations -->
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <!-- ML Signal Classifier -->
+            <div class="interactive-sim-box" id="ml-classifier-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <h4 class="sim-box-title" style="margin:0;"><i class="fa-solid fa-brain" style="color:var(--accent-purple);"></i> ML Modulation Classifier Simulator</h4>
+                <span class="section-tag" style="margin:0;font-size:0.7rem;">Educational ML</span>
+              </div>
+              <p class="sim-box-desc">Deep Neural Network classifying received I/Q constellation symbols in presence of Gaussian channel noise.</p>
+              
+              <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px;">
+                <select id="ml-signal-select" class="calc-unit-select">
+                  <option value="BPSK">BPSK (1 bit/symbol)</option>
+                  <option value="QPSK" selected>QPSK (2 bits/symbol)</option>
+                  <option value="16QAM">16-QAM (4 bits/symbol)</option>
+                </select>
+                <button class="btn btn-primary" id="ml-classify-btn" style="padding:6px 14px;font-size:0.85rem;">Run Classifier</button>
+              </div>
+
+              <div style="display:flex;gap:16px;align-items:center;">
+                <canvas id="ml-constellation-canvas" class="sim-canvas" style="width:160px;height:140px;"></canvas>
+                <div style="flex:1;font-size:0.85rem;line-height:1.7;">
+                  <div>Detected Modulation: <strong id="ml-pred-val" style="color:var(--accent-cyan);">QPSK</strong></div>
+                  <div>Model Confidence: <strong id="ml-conf-val" style="color:var(--accent-emerald);">98.4%</strong></div>
+                  <div>Inference Time: <strong>1.4 ms</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- AI Network Optimization -->
+            <div class="interactive-sim-box" id="ai-opt-card">
+              <h4 class="sim-box-title"><i class="fa-solid fa-sliders" style="color:var(--accent-emerald);"></i> AI Radio Resource Scheduler vs Traditional</h4>
+              <p class="sim-box-desc">Deep Reinforcement Learning (DRL) agent dynamically scheduling subcarriers under cellular congestion:</p>
+              <div style="margin-bottom:8px;">
+                <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
+                  <span id="opt-users-txt">150 active users</span>
+                  <span>AI vs Proportional Fair</span>
+                </div>
+                <input type="range" id="opt-users" min="20" max="500" value="150" style="width:100%;">
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:0.85rem;background:rgba(0,0,0,0.3);padding:10px;border-radius:6px;">
+                <span>Traditional: <strong id="opt-trad-tp" style="color:var(--accent-rose);">1090 Mbps</strong></span>
+                <span>AI Scheduler: <strong id="opt-ai-tp" style="color:var(--accent-emerald);">1930 Mbps (+35% AI Gain)</strong></span>
+              </div>
+            </div>
+
+            <!-- Dynamic Spectrum Access -->
+            <div class="interactive-sim-box">
+              <h4 class="sim-box-title"><i class="fa-solid fa-tower-cell" style="color:var(--accent-amber);"></i> Intelligent Spectrum Sensing (Cognitive Radio)</h4>
+              <p class="sim-box-desc">AI sensing licensed Primary User channels and dynamically shifting Secondary Users into vacant white spaces:</p>
+              <canvas id="spectrum-mgmt-canvas" class="sim-canvas" style="height:110px;"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 16. QUIZ SYSTEM ==================== -->
+    <section class="section" id="quiz-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-award"></i> Knowledge Assessment</span>
+          <h2 class="section-title">Wireless Communication & Generations Quiz</h2>
+          <p class="section-subtitle">Test your mastery of 1G to 5G evolution, Maxwell's laws, fading mechanics, and network architectures with 22 rigorous multiple-choice questions.</p>
+        </div>
+
+        <div class="quiz-wrapper" id="quiz-container">
+          <!-- Active Question Card -->
+          <div class="quiz-card" id="quiz-card">
+            <div class="quiz-progress-track">
+              <div class="quiz-progress-fill" id="quiz-progress-bar"></div>
+            </div>
+
+            <div class="quiz-top-row">
+              <span class="quiz-q-num">Question <span id="quiz-current-num">1</span> of <span id="quiz-total-num">22</span></span>
+              <span class="quiz-topic-tag" id="quiz-topic-badge">1G Basics</span>
+            </div>
+
+            <h3 class="quiz-question-title" id="quiz-question-text">Loading question...</h3>
+
+            <div class="quiz-options-grid" id="quiz-options-container"></div>
+
+            <div class="quiz-feedback-box hidden" id="quiz-feedback"></div>
+
+            <div class="quiz-bottom-actions">
+              <div class="quiz-score-badge">Running Score: <strong id="quiz-score-display">0</strong></div>
+              <div>
+                <button class="btn btn-primary" id="quiz-submit-btn" disabled>Submit Answer</button>
+                <button class="btn btn-primary hidden" id="quiz-next-btn">Next Question →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Final Scorecard -->
+          <div class="quiz-card quiz-results-card hidden" id="quiz-results-card">
+            <div class="score-circle">
+              <span class="score-num" id="final-score-val">0 / 22</span>
+              <span class="score-pct" id="final-pct-val">0%</span>
+            </div>
+
+            <div class="grade-badge" id="final-grade-badge">Grade A+</div>
+            <h3 style="font-size:1.6rem;margin-bottom:8px;">Assessment Completed!</h3>
+            <p id="final-grade-msg" style="max-width:500px;margin:0 auto 24px;color:var(--text-secondary);">
+              Excellent performance! You demonstrate thorough understanding of wireless network evolution.
+            </p>
+
+            <button class="btn btn-primary" id="quiz-restart-btn">
+              <i class="fa-solid fa-rotate-right"></i> Retake Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 17. FLASHCARDS ==================== -->
+    <section class="section" id="flashcards" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-clone"></i> Quick Study Deck</span>
+          <h2 class="section-title">Interactive Wireless Flashcards</h2>
+          <p class="section-subtitle">Click the card to flip between technical questions and concise formula definitions. Use arrow keys or shuffle to revise.</p>
+        </div>
+
+        <div class="flashcards-wrapper">
+          <div class="flashcard-3d-scene">
+            <div class="flashcard-inner" id="flashcard-inner">
+              <!-- Front -->
+              <div class="flashcard-face flashcard-front">
+                <span class="flashcard-term-tag" id="flashcard-term">1G (First Generation)</span>
+                <p class="flashcard-prompt" id="flashcard-front-text">What is 1G and what was its core technological basis?</p>
+                <span class="flashcard-hint"><i class="fa-solid fa-hand-pointer"></i> Click card or press Space to flip</span>
+              </div>
+
+              <!-- Back -->
+              <div class="flashcard-face flashcard-back">
+                <span class="flashcard-term-tag" style="color:var(--accent-emerald);">Answer & Concepts</span>
+                <p class="flashcard-answer" id="flashcard-back-text">Explanation content...</p>
+                <span class="flashcard-hint" style="color:var(--accent-cyan);"><i class="fa-solid fa-rotate-left"></i> Click again to flip back</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flashcard-controls">
+            <button class="btn btn-secondary" id="flashcard-prev-btn" title="Previous Card (Left Arrow)">
+              <i class="fa-solid fa-chevron-left"></i> Prev
+            </button>
+            <button class="btn btn-primary" id="flashcard-flip-btn">
+              <i class="fa-solid fa-repeat"></i> Flip Card
+            </button>
+            <button class="btn btn-secondary" id="flashcard-next-btn" title="Next Card (Right Arrow)">
+              Next <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <button class="btn btn-secondary" id="flashcard-shuffle-btn" title="Shuffle Deck">
+              <i class="fa-solid fa-shuffle"></i>
+            </button>
+            <span class="flashcard-counter-tag" id="flashcard-counter">1 / 16</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 18. TECHNICAL GLOSSARY ==================== -->
+    <section class="section" id="glossary-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-book-bookmark"></i> Reference Dictionary</span>
+          <h2 class="section-title">Wireless Communication Technical Glossary</h2>
+          <p class="section-subtitle">Search over 25 comprehensive, academically vetted definitions spanning RF physics, protocols, and 5G standards.</p>
+        </div>
+
+        <div class="search-input-box glossary-search-bar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="glossary-search-input" placeholder="Search technical terms (e.g. OFDMA, Fading, Beamforming)...">
+        </div>
+
+        <div class="glossary-pills-row" id="glossary-pills"></div>
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 19. ABOUT PROJECT & METHODOLOGY ==================== -->
+    <section class="section" id="about-project" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-file-lines"></i> Academic Documentation</span>
+          <h2 class="section-title">About the Project</h2>
+          <p class="section-subtitle">Problem statement, academic objectives, simulation methodology, expected outcomes, and future research scope.</p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:32px;max-width:960px;margin:0 auto;">
+          <div class="deepdive-card">
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--accent-cyan);"><i class="fa-solid fa-bullseye"></i> Problem Statement</h3>
+            <p style="font-size:0.95rem;line-height:1.7;">
+              Understanding four decades of mobile telecommunication evolution requires synthesizing complex mathematical models (Free-Space Path Loss, Fourier transforms, Shannon's capacity limit), radio frequency physics, and heterogeneous cloud-native network architectures. Traditional textbooks present these concepts through static diagrams that fail to convey dynamic wireless phenomena such as Rayleigh fading, co-channel interference, Doppler shifts, and millimeter-wave beamforming. This project addresses this pedagogical gap by providing an interactive educational exhibition system.
+            </p>
+          </div>
+
+          <div class="deepdive-card">
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--accent-emerald);"><i class="fa-solid fa-list-check"></i> Project Objectives</h3>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;font-size:0.95rem;color:var(--text-secondary);">
+              <li>✔ Comprehensively explore the architectural transitions from 1G analog voice to 5G multi-service networks.</li>
+              <li>✔ Provide real-time mathematical computational tools for Friis Free-Space Path Loss and electromagnetic wavelength relations.</li>
+              <li>✔ Implement interactive HTML5 Canvas simulators for multipath fading, noise/SINR analysis, and antenna beam patterns.</li>
+              <li>✔ Examine modern 5G vertical applications including autonomous driving (C-V2X), remote telesurgery, and massive IoT grids.</li>
+              <li>✔ Demonstrate the application of Artificial Intelligence and Deep Learning in modern wireless radio resource management.</li>
+            </ul>
+          </div>
+
+          <div class="deepdive-card">
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--accent-amber);"><i class="fa-solid fa-gears"></i> Methodology</h3>
+            <p style="font-size:0.95rem;line-height:1.7;">
+              The application is engineered using modular, standards-compliant web technologies with zero external heavy framework bloat. Physics simulations are modeled via 60 FPS requestAnimationFrame canvas pipelines implementing exact stochastic formulas (Rayleigh distribution, inverse-square path loss, and Fourier synthesizers). The comparison dashboard and calculators feature step-by-step mathematical derivations to reinforce pedagogical comprehension.
+            </p>
+          </div>
+
+          <div class="deepdive-card">
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--accent-purple);"><i class="fa-solid fa-telescope"></i> Future Research Scope</h3>
+            <p style="font-size:0.95rem;line-height:1.7;">
+              While this micro-project focuses strictly on the established <strong>1G to 5G</strong> evolution, emerging wireless research frontiers provide exciting avenues for future extension:
+            </p>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:10px;font-size:0.9rem;color:var(--text-secondary);">
+              <li>• <strong>5G-Advanced (3GPP Release 18/19):</strong> AI-native radio interfaces and XR extended reality optimization.</li>
+              <li>• <strong>Reconfigurable Intelligent Surfaces (RIS):</strong> Smart programmable metamaterials reshaping wireless propagation environments.</li>
+              <li>• <strong>Sub-Terahertz Communications:</strong> Exploring 100 GHz to 1 THz frequencies for ultra-dense holographic communications.</li>
+              <li>• <strong>Emerging 6G Concepts (ITU-R IMT-2030):</strong> Integrated Sensing and Communication (ISAC) and ubiquitous artificial general intelligence.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 20. ACADEMIC REFERENCES ==================== -->
+    <section class="section" id="references-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Bibliography</span>
+          <h2 class="section-title">Technical References & Standards</h2>
+          <p class="section-subtitle">Vetted technical literature distinguishing established wireless engineering textbooks and 3GPP standards from emerging research.</p>
+        </div>
+
+        <div class="deepdive-grid">
+          <div>
+            <h3 style="font-size:1.2rem;margin-bottom:16px;color:var(--accent-cyan);display:flex;align-items:center;gap:8px;">
+              <i class="fa-solid fa-book"></i> Established Standards & Textbooks
+            </h3>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div class="spec-box" style="padding:16px;">
+                <strong>Rappaport, Theodore S. (2002)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>Wireless Communications: Principles and Practice (2nd Ed.)</em>. Prentice Hall PTR / Pearson. Detailed treatment of cellular frequency reuse, multipath fading channels, and mobile propagation models.
+                </p>
+              </div>
+              <div class="spec-box" style="padding:16px;">
+                <strong>Goldsmith, Andrea (2005)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>Wireless Communications</em>. Cambridge University Press. Foundations of multi-antenna MIMO capacity, spread-spectrum CDMA, and digital modulation.
+                </p>
+              </div>
+              <div class="spec-box" style="padding:16px;">
+                <strong>3GPP Technical Specifications (Rel 8 – Rel 17)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>3GPP TS 36.300 (LTE E-UTRA Overall Description)</em> & <em>TS 38.300 (5G NR Overall Description)</em>. ETSI Standards.
+                </p>
+              </div>
+              <div class="spec-box" style="padding:16px;">
+                <strong>ITU-R Recommendation M.2083-0 (2015)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>IMT Vision: Framework and overall objectives of the future development of IMT for 2020 and beyond</em>. International Telecommunication Union, Geneva.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 style="font-size:1.2rem;margin-bottom:16px;color:var(--accent-purple);display:flex;align-items:center;gap:8px;">
+              <i class="fa-solid fa-microscope"></i> Emerging & Future Wireless Research
+            </h3>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div class="spec-box" style="padding:16px;">
+                <strong>3GPP Release 18: 5G-Advanced (2023–2024)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>TR 38.843: Study on Artificial Intelligence and Machine Learning for NR Air Interface</em>. Standardizing neural network beam management and CSI feedback compression.
+                </p>
+              </div>
+              <div class="spec-box" style="padding:16px;">
+                <strong>IEEE Communications Magazine (2022)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>AI-Native Wireless Networks: Architecture, Key Technologies, and Challenges</em>. IEEE Communications Society, Vol. 60, Issue 11.
+                </p>
+              </div>
+              <div class="spec-box" style="padding:16px;">
+                <strong>ITU-R IMT-2030 (6G) Framework (2023)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>Future Technology Trends of Terrestrial IMT Systems Towards 2030 and Beyond</em>. Working Party 5D Technical Report.
+                </p>
+              </div>
+              <div class="spec-box" style="padding:16px;">
+                <strong>IEEE Transactions on Wireless Communications (2024)</strong>
+                <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+                  <em>Reconfigurable Intelligent Surfaces for 6G Wireless Communications: Principles and Challenges</em>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 21. SITE FOOTER ==================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">1G to 5G Comparison System</div>
+          <div class="footer-brand-sub">Mobile Network Evolution</div>
+          <p class="footer-desc">
+            A comprehensive, interactive college micro-project developed for academic evaluation. Built to demonstrate four decades of wireless communication innovations through interactive simulation and quantitative analysis.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Academic Information</h4>
+          <ul class="footer-academic-list">
+            <li><strong>Course:</strong> NYECM03 – Intro to Wireless Communication</li>
+            <li><strong>College:</strong> Sandip University</li>
+            <li><strong>School:</strong> School of Computer Sciences and Engineering</li>
+            <li><strong>Department:</strong> AI & Machine Learning</li>
+            <li><strong>Class:</strong> T.E. AIML – Division D</li>
+            <li><strong>Group:</strong> TE-AIML-D-01</li>
+            <li><strong>Academic Year:</strong> 2026–27 (Odd Semester)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Project Team Members</h4>
+          <ul class="footer-team-list">
+            <li class="footer-member-item">
+              <span class="f-member-name">ALUR PRANIL REDDY</span>
+              <span class="f-member-prn">PRN: 250105232019</span>
+            </li>
+            <li class="footer-member-item">
+              <span class="f-member-name">KOMMANABOINA RAMA SWAMY</span>
+              <span class="f-member-prn">PRN: 240105131203</span>
+            </li>
+            <li class="footer-member-item">
+              <span class="f-member-name">S V P K H RAMA CHANDRA VARMA</span>
+              <span class="f-member-prn">PRN: 240105131187</span>
+            </li>
+            <li class="footer-member-item">
+              <span class="f-member-name">CHUNDRU HEMANTH</span>
+              <span class="f-member-prn">PRN: 240105231340</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>© 2026–2027 Group TE-AIML-D-01 | Department of Artificial Intelligence & Machine Learning, Sandip University. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 22. GLOBAL SEARCH MODAL (CTRL+K) ==================== -->
+  <div class="modal-overlay hidden" id="search-modal">
+    <div class="search-modal-box">
+      <div class="search-header-bar">
+        <i class="fa-solid fa-magnifying-glass" style="color:var(--accent-cyan);"></i>
+        <input type="text" id="global-search-input" placeholder="Type to search modules, formulas, calculators, glossary..." autocomplete="off">
+        <button class="preset-chip-btn" id="search-close-btn" style="padding:4px 10px;">Esc</button>
+      </div>
+      <div class="search-results-list" id="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- ==================== 23. COLLEGE PRESENTATION MODE MODAL (15 SLIDES) ==================== -->
+  <div class="presentation-modal-wrapper hidden" id="presentation-modal">
+    <div class="pres-top-bar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <span class="brand-logo" style="font-size:1.05rem;"><i class="fa-solid fa-tv" style="color:var(--accent-cyan);"></i> Seminar Deck</span>
+        <span class="pres-counter-badge">Slide <span id="pres-slide-num">1</span> of <span id="pres-total-slides">15</span></span>
+      </div>
+
+      <div class="pres-actions-group">
+        <button class="nav-action-btn" id="pres-fullscreen-btn" title="Toggle Fullscreen (F)">
+          <i class="fa-solid fa-expand"></i> <span class="desktop-only">Fullscreen</span>
+        </button>
+        <button class="nav-action-btn" id="pres-close-btn" title="Exit Presentation (Esc)">
+          <i class="fa-solid fa-xmark"></i> <span class="desktop-only">Exit</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="pres-progress-bar-container">
+      <div class="pres-progress-bar-fill" id="pres-progress-bar"></div>
+    </div>
+
+    <div class="pres-viewport">
+      <div class="pres-slide-box" id="pres-slide-content"></div>
+    </div>
+
+    <div class="pres-bottom-controls">
+      <button class="btn btn-secondary" id="pres-prev-btn">
+        <i class="fa-solid fa-arrow-left"></i> Previous Slide
+      </button>
+      <div style="font-size:0.8rem;color:var(--text-muted);" class="desktop-only">
+        Keyboard Controls: <kbd>Left</kbd> / <kbd>Right</kbd> arrows • <kbd>Space</kbd> • <kbd>F</kbd> Fullscreen • <kbd>Esc</kbd> Exit
+      </div>
+      <button class="btn btn-primary" id="pres-next-btn">
+        Next Slide <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 24. GUIDED JOURNEY TOUR MODAL ==================== -->
+  <div class="journey-modal-wrapper hidden" id="journey-modal">
+    <div class="journey-top-bar">
+      <div style="display:flex;align-items:center;gap:16px;">
+        <strong style="font-size:1.1rem;color:var(--accent-cyan);"><i class="fa-solid fa-route"></i> Journey Through 1G to 5G</strong>
+        <div class="journey-step-indicators">
+          <button class="journey-step-indicator active" data-gen="1G">1G</button>
+          <button class="journey-step-indicator" data-gen="2G">2G</button>
+          <button class="journey-step-indicator" data-gen="3G">3G</button>
+          <button class="journey-step-indicator" data-gen="4G">4G</button>
+          <button class="journey-step-indicator" data-gen="5G">5G</button>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button class="nav-action-btn" id="journey-voice-btn" title="Toggle Audio Narration">
+          <i class="fa-solid fa-volume-xmark"></i> Voice OFF
+        </button>
+        <button class="nav-action-btn" id="journey-close-btn" title="Close Tour">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="pres-progress-bar-container">
+      <div class="pres-progress-bar-fill" id="journey-timer-bar" style="background:var(--accent-cyan);"></div>
+    </div>
+
+    <div class="journey-viewport">
+      <div id="journey-stage" style="width:100%;max-width:850px;"></div>
+    </div>
+
+    <div class="pres-bottom-controls">
+      <button class="btn btn-secondary" id="journey-prev-btn"><i class="fa-solid fa-chevron-left"></i> Previous</button>
+      <div style="display:flex;gap:10px;">
+        <button class="btn btn-primary" id="journey-play-btn"><i class="fa-solid fa-pause"></i> Pause</button>
+        <button class="btn btn-secondary" id="journey-restart-btn"><i class="fa-solid fa-rotate-left"></i> Restart</button>
+      </div>
+      <button class="btn btn-primary" id="journey-next-btn">Next Generation <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/calculators.js"></script>
+  <script src="js/simulators.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script src="js/presentation.js"></script>
+  <script src="js/journey.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
